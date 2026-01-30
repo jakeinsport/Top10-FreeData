@@ -1,0 +1,46 @@
+1. StatsBomb Open Data
+* Best for: Event data, and building advanced models (xT).
+* Why: It is the industry standard for detail. Essential if you use Python/R.
+* Link: StatsBomb Open Data
+
+2. WhoScored (via Scraping)
+* Best for: Detailed match events and individual actions.
+* Why: Historical database. Note: No native xG.
+* Link: WhoScored
+
+3. Understat
+* Best for: xG (Expected Goals) and Shot Maps.
+* Why: The easiest source to scrape for shot location data. Covers top leagues from 2014/15.
+* Link: Understat
+
+4. SofaScore
+* Best for: Live data and reliable xG values.
+* Why: Their API is surprisingly accessible if you dig a little. Great for live dashboards.
+* Link: SofaScore
+
+5. The Analyst (Opta)
+* Best for: Official Opta metrics.
+* Why: While it isn’t a database, there is some great inspiration on here for visuals.
+* Link: The Analyst
+
+Community Dashboards & Tools (No Coding Required)
+6. Best11 & Match Reports (by Ben Griffis)
+* Best for: Post-game PDF reports and quick analysis.
+* Link: Best11
+
+7. Player Dashboard (by WT_Analysis)
+* Best for: Pizza charts and visuals covering 20+ leagues.
+* Link: Player Dashboard
+
+8. Strikr (by Sahil Gidwani)
+* Best for: Advanced shot analysis using Understat data.
+* Link: Strikr App
+
+9. Earpiece (by Twelve Football)
+* Best for: AI-generated match and player reports (7 free/month).
+* Link: Twelve Football
+
+10. Soccerdata (Python Library)
+* Best for: The Python web scraping.
+* Why: A scraper that works for WhoScored, SoFifa, and FiveThirtyEight.
+* Link: Soccerdata GitHub
